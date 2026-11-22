@@ -3,8 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Download - File Converter Pro</title>
+  <title>Download File Converter Pro for Windows 10/11 - Free</title>
   <meta name="description" content="Download File Converter Pro for Windows 10/11. Installer or portable zip — both free, no account needed.">
+  <link rel="canonical" href="https://file-converter-pro.org/download.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://file-converter-pro.org/download.html" />
+  <meta property="og:title" content="Download File Converter Pro for Windows 10/11 - Free" />
+  <meta property="og:description" content="Download File Converter Pro for Windows 10/11. Installer or portable zip — both free, no account needed." />
+  <meta property="og:image" content="https://file-converter-pro.org/images/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="File Converter Pro — free offline file converter for Windows" />
+  <meta property="og:site_name" content="File Converter Pro" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://file-converter-pro.org/download.html" />
+  <meta name="twitter:title" content="Download File Converter Pro for Windows 10/11 - Free" />
+  <meta name="twitter:description" content="Download File Converter Pro for Windows 10/11. Installer or portable zip — both free, no account needed." />
+  <meta name="twitter:image" content="https://file-converter-pro.org/images/social-preview.png" />
+  <meta name="twitter:image:alt" content="File Converter Pro — free offline file converter for Windows" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#060505" />
   <link rel="icon" href="images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -15,12 +33,13 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Donation modal -->
-  <div id="donation-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div id="donation-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
     <div class="modal-box">
       <button class="modal-close" id="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
       <div class="modal-emoji">☕</div>
       <h2 id="modal-title">Your download is starting</h2>
       <p>FCP is built by one person in their spare time. No team, no ads, no subscriptions. If it saves you time or frustration, even a small donation makes a real difference.</p>
+      <p class="modal-retry"><a id="modal-redownload" href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe">Download didn't start? Try again</a></p>
       <div class="modal-actions">
         <a id="modal-kofi-btn" href="https://ko-fi.com/hyacinthe_primus/goal?g=0" rel="noopener" class="btn btn-primary" data-fcp-href="kofiUrl">
           <i class="fas fa-heart"></i> Support on Ko-fi
@@ -29,10 +48,7 @@
           <i class="fab fa-github"></i> Star on GitHub instead
         </a>
       </div>
-      <button class="modal-skip" id="modal-skip">No thanks, just download</button>
-      <div class="download-starting" id="download-starting">
-        <i class="fas fa-check-circle"></i> Download started — enjoy FCP!
-      </div>
+      <button class="modal-skip" id="modal-skip">No thanks</button>
     </div>
   </div>
 
@@ -41,11 +57,11 @@
       <div class="header-content">
         <div class="logo">
           <a href="index.html">
-            <img src="images/logo.png" alt="FC" class="logo-mark">
+            <img src="images/logo-128.png" alt="File Converter Pro" class="logo-mark" width="128" height="128">
             <span class="logo-text">File Converter Pro<em>built on a desk, not in a cloud</em></span>
           </a>
         </div>
-        <button class="mobile-menu-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation" id="mobile-toggle" aria-expanded="false" aria-controls="main-nav">
           <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
         <nav class="main-nav" id="main-nav">
@@ -77,7 +93,7 @@
         <p>Windows 10 / 11 · 64-bit · Free forever · v<span data-fcp="version">1.0.8</span></p>
         <div class="download-count">
           <i class="fas fa-download"></i>
-          <span id="dl-count">4,568</span>+ downloads and counting
+          <span id="dl-count">6,000</span>+ downloads and counting
         </div>
       </div>
     </section>
@@ -91,10 +107,9 @@
             <div class="card-icon"><i class="fas fa-box-open"></i></div>
             <h3>Installer</h3>
             <p class="card-sub">Creates shortcuts, sets up the right-click context menu, and handles optional file associations. Runs silently, the whole thing takes about 10 seconds.</p>
-            <a href="#"
+            <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe"
                class="btn btn-primary download-trigger"
-               data-fcp-dl="installerUrl"
-               data-href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe">
+               data-fcp-dl="installerUrl">
               <i class="fas fa-download"></i> FileConverterPro_Setup_v<span data-fcp="version">1.0.8</span>.exe
             </a>
             <p class="card-meta">No admin rights required · ~130 MB</p>
@@ -104,10 +119,9 @@
             <div class="card-icon"><i class="fas fa-file-archive"></i></div>
             <h3>Portable ZIP</h3>
             <p class="card-sub">No installer, no registry changes. Extract the folder wherever you want: a USB drive, a project folder, the desktop and run the app directly. Settings live inside the folder and move with it.</p>
-            <a href="#"
+            <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/File_Converter_Pro_v1.0.8.zip"
                class="btn btn-outline download-trigger"
-               data-fcp-dl="portableUrl"
-               data-href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/File_Converter_Pro_v1.0.8.zip">
+               data-fcp-dl="portableUrl">
               <i class="fas fa-download"></i> File_Converter_Pro_v<span data-fcp="version">1.0.8</span>.zip
             </a>
             <p class="card-meta">No file associations set automatically</p>
@@ -222,7 +236,7 @@
       <div class="footer-grid">
         <div class="footer-col footer-brand">
           <div class="footer-logo">
-            <img src="images/logo.png" alt="FC" class="logo-mark" style="height:32px;">
+            <img src="images/logo-128.png" alt="File Converter Pro" class="logo-mark" width="128" height="128" style="height:32px;">
             <span>File Converter Pro</span>
           </div>
           <p>Free, offline, all-in-one file converter for Windows. Built to feel like a real product.</p>

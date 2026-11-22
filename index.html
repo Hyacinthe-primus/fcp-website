@@ -12,7 +12,10 @@
   <meta property="og:url" content="https://file-converter-pro.org/" />
   <meta property="og:title" content="File Converter Pro - Free Offline File Converter for Windows" />
   <meta property="og:description" content="Convert documents, images, audio, and video — 100% offline, no uploads, no limits. OCR, automation and custom themes. Free for Windows 10/11." />
-  <meta property="og:image" content="https://raw.githubusercontent.com/Hyacinthe-primus/fcp-website/main/images/social-preview.png" />
+  <meta property="og:image" content="https://file-converter-pro.org/images/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="File Converter Pro — free offline file converter for Windows" />
   <meta property="og:site_name" content="File Converter Pro" />
 
   <!-- Twitter -->
@@ -20,12 +23,13 @@
   <meta name="twitter:url" content="https://file-converter-pro.org/" />
   <meta name="twitter:title" content="File Converter Pro - Free Offline File Converter for Windows" />
   <meta name="twitter:description" content="Convert documents, images, audio, and video — 100% offline, no uploads, no limits. OCR, automation and custom themes. Free for Windows 10/11." />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/Hyacinthe-primus/fcp-website/main/images/social-preview.png" />
+  <meta name="twitter:image" content="https://file-converter-pro.org/images/social-preview.png" />
+  <meta name="twitter:image:alt" content="File Converter Pro — free offline file converter for Windows" />
 
   <!-- SEO -->
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Hyacinthe Primus" />
-  <meta name="theme-color" content="#1b1712" />
+  <meta name="theme-color" content="#060505" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -64,11 +68,11 @@
       <div class="header-content">
         <div class="logo">
           <a href="index.html">
-            <img src="images/logo.png" alt="FC" class="logo-mark">
+            <img src="images/logo-128.png" alt="File Converter Pro" class="logo-mark" width="128" height="128">
             <span class="logo-text">File Converter Pro<em>built on a desk, not in a cloud</em></span>
           </a>
         </div>
-        <button class="mobile-menu-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation" id="mobile-toggle" aria-expanded="false" aria-controls="main-nav">
           <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
         <nav class="main-nav" id="main-nav">
@@ -137,7 +141,11 @@
                 </div>
                 <span class="screen-title">FCP.exe — running on my laptop, not a server</span>
               </div>
-              <img src="images/preview.gif" alt="File Converter Pro in action" class="hero-img">
+              <video class="hero-img" data-autoplay autoplay muted loop playsinline preload="auto"
+                     poster="images/preview-poster.webp" width="960" height="540"
+                     aria-label="File Converter Pro converting files">
+                <source src="images/preview.mp4" type="video/mp4">
+              </video>
             </div>
           </div>
         </div>
@@ -155,7 +163,7 @@
             <span>Works with the Wi-Fi off</span>
           </div>
           <div class="trust-item"><i class="fas fa-infinity"></i> <span>No file size limits</span></div>
-          <div class="trust-item"><i class="fas fa-download"></i> <strong><span id="dl-count">4,568</span>+ downloads</strong></div>
+          <div class="trust-item"><i class="fas fa-download"></i> <strong><span id="dl-count">6,000</span>+ downloads</strong></div>
           <div class="trust-item"><i class="fab fa-github"></i> <span>Open source on GitHub</span></div>
         </div>
       </div>
@@ -447,7 +455,7 @@
       <div class="footer-grid">
         <div class="footer-col footer-brand">
           <div class="footer-logo">
-            <img src="images/logo.png" alt="FC" class="logo-mark" style="height:32px;">
+            <img src="images/logo-128.png" alt="File Converter Pro" class="logo-mark" width="128" height="128" style="height:32px;">
             <span>File Converter Pro</span>
           </div>
           <p>Free, offline, all-in-one file converter for Windows. Built to feel like a real product.</p>

@@ -37,28 +37,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll(".download-trigger[data-fcp-dl]").forEach((el) => {
     const key = el.dataset.fcpDl;
-    if (FCP[key]) el.dataset.href = FCP[key];
+    if (FCP[key]) el.href = FCP[key];
   });
 
   document.querySelectorAll("[data-fcp-issue]").forEach((el) => {
     el.href = FCP.githubUrl + "/issues/new?template=feature_request.md";
   });
-
-  const dlCountEls = document.querySelectorAll("#dl-count");
-  if (dlCountEls.length) {
-    fetch("https://api.github.com/repos/Hyacinthe-primus/File-Converter-Pro/releases", {
-      headers: { Accept: "application/vnd.github+json" },
-    })
-      .then((r) => r.json())
-      .then((releases) => {
-        if (!Array.isArray(releases)) return;
-        const total = releases.reduce(
-          (sum, release) =>
-            sum + (release.assets || []).reduce((s, a) => s + (a.download_count || 0), 0),
-          0
-        );
-        if (total > 0) dlCountEls.forEach((el) => (el.textContent = total.toLocaleString("en-US")));
-      })
-      .catch(() => {});
-  }
 });

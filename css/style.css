@@ -57,6 +57,7 @@
 
 /* Reset */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; font-size: 16px; }
 body {
   font-family: var(--font-body);
@@ -201,7 +202,7 @@ h1,h2,h3,h4,h5,h6 { color: var(--ink); font-family: var(--font-display); font-we
 
 .logo a { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
 .logo-mark {
-  height: 40px; flex-shrink: 0;
+  height: 40px; width: auto; flex-shrink: 0;
   display: block;
 }
 .logo-text { font-family: var(--font-display); text-transform: uppercase; font-size: 1.05rem; color: var(--ink); letter-spacing: -0.01em; }
@@ -282,7 +283,7 @@ h1,h2,h3,h4,h5,h6 { color: var(--ink); font-family: var(--font-display); font-we
 .dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--ink); }
 .dot-red { background: var(--marker); } .dot-yellow { background: var(--sticky); } .dot-green { background: var(--moss); }
 .screen-title { font-family: var(--font-mono); font-size: .7rem; color: var(--ink-faint); margin-left: .3rem; }
-.hero-img { width: 100%; }
+.hero-img { width: 100%; height: auto; display: block; }
 
 .fade-up { opacity: 0; transform: translateY(14px); animation: fadeUp .55s ease forwards; }
 .fade-up-1 { animation-delay: .02s; } .fade-up-2 { animation-delay: .09s; } .fade-up-3 { animation-delay: .16s; }
@@ -450,7 +451,7 @@ h1,h2,h3,h4,h5,h6 { color: var(--ink); font-family: var(--font-display); font-we
 }
 .feature-detail.reverse .feature-visual { transform: rotate(1.1deg); }
 .feature-visual::before { content: ""; position: absolute; width: 48px; height: 18px; top: -11px; left: 24px; background: repeating-linear-gradient(45deg, var(--tape), var(--tape) 3px, var(--tape-2) 3px, var(--tape-2) 6px); opacity: .85; transform: rotate(-4deg); box-shadow: 0 1px 2px var(--shadow-soft); }
-.feature-visual img { width: 100%; }
+.feature-visual img, .feature-visual video { width: 100%; height: auto; display: block; }
 @media (max-width: 880px) {
   .feature-detail, .feature-detail.reverse { grid-template-columns: 1fr; }
   .feature-detail.reverse .feature-detail-content, .feature-detail.reverse .feature-visual { order: initial; }
@@ -493,8 +494,8 @@ h1,h2,h3,h4,h5,h6 { color: var(--ink); font-family: var(--font-display); font-we
 .alert a { font-weight: 600; }
 
 /* Donation modal */
-.modal-overlay { position: fixed; inset: 0; background: rgba(20,17,12,.7); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1.5rem; opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility .2s; }
-.modal-overlay.open { opacity: 1; visibility: visible; }
+.modal-overlay { position: fixed; inset: 0; background: rgba(20,17,12,.7); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1.5rem; opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility 0s linear .2s; }
+.modal-overlay.open { opacity: 1; visibility: visible; transition: opacity .2s ease, visibility 0s; }
 .modal-box { position: relative; background: var(--card); border: 2px solid var(--ink); max-width: 420px; width: 100%; padding: 2.2rem 1.9rem 1.9rem; text-align: center; box-shadow: 8px 8px 0 var(--shadow-hard); }
 .modal-emoji { font-size: 2.4rem; margin-bottom: .8rem; }
 .modal-box h2 { font-size: 1.25rem; margin-bottom: .8rem; }
@@ -502,8 +503,8 @@ h1,h2,h3,h4,h5,h6 { color: var(--ink); font-family: var(--font-display); font-we
 .modal-close { position: absolute; top: .8rem; right: .8rem; background: none; border: 2px solid var(--ink); width: 30px; height: 30px; border-radius: 50%; cursor: pointer; color: var(--ink); }
 .modal-actions { display: flex; flex-direction: column; gap: .7rem; margin-top: 1.2rem; }
 .modal-skip { display: block; margin: 1rem auto 0; background: none; border: none; font-family: var(--font-mono); font-size: .78rem; text-decoration: underline; color: var(--ink-faint); cursor: pointer; }
-.download-starting { display: none; margin-top: 1rem; font-family: var(--font-mono); font-size: .82rem; color: var(--moss); }
-.download-starting.visible { display: block; }
+.modal-retry { margin-top: .7rem; font-size: .8rem; }
+.modal-retry a { color: var(--ink-soft); }
 
 /* ROADMAP PAGE */
 .roadmap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }

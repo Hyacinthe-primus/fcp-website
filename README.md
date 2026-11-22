@@ -31,6 +31,7 @@ Version numbers, download URLs and shared project links are centralized in [`js/
 | **HTML5** | Page structure |
 | **CSS3** | Styling and responsive design |
 | **Vanilla JavaScript** | Interactivity |
+| **WebP / MP4 (H.264)** | Optimized screenshots and demo clips |
 | **Font Awesome 6.4** | Icons |
 | **Google Fonts** | Archivo Black, Libre Franklin & Space Mono |
 | **GitHub Pages** | Deployment |
@@ -44,6 +45,27 @@ Version numbers, download URLs and shared project links are centralized in [`js/
 | [`download.html`](download.html) | Download options and donation modal |
 | [`roadmap.html`](roadmap.html) | Development roadmap |
 | [`docs.html`](docs.html) | Full documentation |
+| [`404.html`](404.html) | Custom not-found page |
+
+## Assets
+
+The pages load optimized delivery assets:
+
+- `images/preview.mp4` + `images/preview-poster.webp` replace the hero `preview.gif`.
+- `images/features/ui.mp4` + `images/features/ui-poster.webp` replace the feature `ui.gif`.
+- `images/features/*.webp` are 1200px-wide WebP versions of the PNG screenshots.
+- `images/logo-128.png` is the logo size used by the site; `images/logo.png` remains the full-resolution source.
+- The original PNG/GIF files are kept as source assets and are not requested by the pages.
+
+After replacing a feature screenshot, regenerate the WebP derivatives with:
+
+```bash
+python scripts/optimize-images.py
+```
+
+This optional step requires [Pillow](https://pillow.readthedocs.io/). The demo clips are produced with `ffmpeg`; see the commands in the script's docstring.
+
+`robots.txt`, `sitemap.xml`, and `404.html` provide the search-engine and GitHub Pages plumbing.
 
 ## Local Development
 
