@@ -14,6 +14,12 @@
   <a href="https://ko-fi.com/hyacinthe_primus/goal?g=0">Support</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Hyacinthe-primus/fcp-website/actions/workflows/check-download-links.yml">
+    <img src="https://github.com/Hyacinthe-primus/fcp-website/actions/workflows/check-download-links.yml/badge.svg" alt="Check download links">
+  </a>
+</p>
+
 ---
 
 ## Overview
@@ -64,6 +70,16 @@ python scripts/optimize-images.py
 ```
 
 This optional step requires [Pillow](https://pillow.readthedocs.io/). The demo clips are produced with `ffmpeg`; see the commands in the script's docstring.
+
+## Download link check
+
+[`check-download-links.yml`](.github/workflows/check-download-links.yml) runs daily and whenever download-related files change. It reads the version and asset URLs from `js/config.js`, scans the HTML for download links, and verifies everything against the latest **stable** release of the app repository, ignoring drafts, prereleases, and beta/alpha/rc tags.
+
+Run the same check locally with:
+
+```bash
+python scripts/check-download-links.py
+```
 
 `robots.txt`, `sitemap.xml`, and `404.html` provide the search-engine and GitHub Pages plumbing.
 
