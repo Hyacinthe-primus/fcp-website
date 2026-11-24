@@ -7,6 +7,7 @@ const FCP = {
   themesUrl: "https://github.com/Hyacinthe-primus/FCP-themes",
   contributingUrl: "https://github.com/Hyacinthe-primus/File-Converter-Pro/blob/main/CONTRIBUTING.md",
   releaseUrl: "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest",
+  storeUrl: "https://apps.microsoft.com/detail/9NSV0DS5R6JH",
   installerUrl: "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe",
   portableUrl: "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/File_Converter_Pro_v1.0.8.zip",
   kofiUrl: "https://ko-fi.com/hyacinthe_primus/goal?g=0",

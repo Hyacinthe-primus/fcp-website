@@ -108,7 +108,8 @@
           <div class="docs-content">
 
             <h2 id="install">Installation</h2>
-            <p>Download the latest <strong>FileConverterPro_Setup_v<span data-fcp="version">1.0.8</span>.exe</strong> from the <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases" target="_blank" rel="noopener">Releases page</a> and run it.</p>
+            <p>Install <strong>File Converter Pro</strong> from the <a href="https://apps.microsoft.com/detail/9NSV0DS5R6JH" target="_blank" rel="noopener" data-fcp-href="storeUrl">Microsoft Store</a> to get automatic updates. The Store version has no Explorer context menu, and watch folders run while the app is open.</p>
+            <p>For the full feature set, including the Explorer context menu and daemon autostart, download the latest <strong>FileConverterPro_Setup_v<span data-fcp="version">1.0.8</span>.exe</strong> from the <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases" target="_blank" rel="noopener">Releases page</a> and run it.</p>
             <p>The installer:</p>
             <ul>
               <li>Runs without administrator rights</li>
@@ -126,7 +127,7 @@
             </div>
 
             <h2 id="portable">Portable version</h2>
-            <p>Download the <code>.zip</code> from the <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases" target="_blank" rel="noopener">Releases page</a>, extract anywhere, and run <code>FCP.exe</code>. All settings, history, and achievements are stored in the same folder, you can move the folder and everything moves with it.</p>
+            <p>Download the <code>.zip</code> from the <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases" target="_blank" rel="noopener">Releases page</a>, extract anywhere, and run <code>FCP.exe</code>. Settings, history and achievements are stored in <code>%LOCALAPPDATA%\FileConverterPro</code>, so you can move the app folder without losing them. Set <code>FCP_DATA_DIR</code> to an absolute folder to keep the data beside the app instead.</p>
             <div class="alert">The portable version does not create automatic file associations for <code>.fcproj</code> files. Open projects via <strong>File → Open Project</strong> inside the app.</div>
 
             <h3>PowerShell one-liner (portable)</h3>
@@ -214,7 +215,7 @@ python src/main.py</code>
                 <tr><td>HEIC output</td><td>HEIC/HEIF input is supported, but HEIC output requires an extra plugin and is unavailable in the bundled build.</td></tr>
                 <tr><td>DNG output</td><td>DNG/RAW files are supported as inputs; DNG output requires a Pillow DNG writer and is unavailable in the bundled build.</td></tr>
                 <tr><td>OCR</td><td>Requires Tesseract and its language data. Accuracy depends on scan quality and the installed language packs. Orientation can be automatic or a custom angle in degrees.</td></tr>
-                <tr><td>No cloud / sync</td><td>History and settings are local only – no account or multi-device sync. The portable build keeps everything in its folder.</td></tr>
+                <tr><td>No cloud / sync</td><td>History and settings are local only – no account or multi-device sync. User data lives in %LOCALAPPDATA%\FileConverterPro.</td></tr>
                 <tr><td>Solo development</td><td>Progression depends on availability outside of studies.</td></tr>
               </tbody>
             </table>
@@ -242,6 +243,7 @@ python src/main.py</code>
           <p class="footer-tagline">Because file conversion should actually feel good.</p>
           <div class="footer-social">
             <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro" aria-label="GitHub" target="_blank" rel="noopener" data-fcp-href="githubUrl"><i class="fab fa-github"></i></a>
+            <a href="https://apps.microsoft.com/detail/9NSV0DS5R6JH" aria-label="Microsoft Store" target="_blank" rel="noopener" data-fcp-href="storeUrl"><i class="fab fa-microsoft"></i></a>
             <a href="https://hyacinthe-primus.itch.io/file-converter-pro" aria-label="itch.io" target="_blank" rel="noopener" data-fcp-href="itchioUrl"><i class="fas fa-gamepad"></i></a>
             <a href="https://ko-fi.com/hyacinthe_primus/goal?g=0" aria-label="Ko-fi" target="_blank" rel="noopener" data-fcp-href="kofiUrl"><i class="fas fa-heart"></i></a>
           </div>
