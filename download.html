@@ -152,17 +152,17 @@
 
         <div class="section-header" style="margin-top:3.5rem">
           <p class="section-label">Terminal</p>
-          <h2 class="section-title" style="font-size:1.4rem">One-line install from PowerShell</h2>
-          <p class="section-sub" style="font-size:.88rem">For people who'd rather not click through an installer. Runs as a regular user – no admin permissions needed.</p>
+          <h2 class="section-title" style="font-size:1.4rem">Install from the terminal</h2>
+          <p class="section-sub" style="font-size:.88rem">Prefer the command line? Install with winget, the official Windows package manager.</p>
         </div>
 
-        <p style="margin-bottom:.75rem;font-size:.9rem;"><strong style="color:var(--ink)">Installer (silent):</strong></p>
+        <p style="margin-bottom:.75rem;font-size:.9rem;"><strong style="color:var(--ink)">Windows Package Manager:</strong></p>
         <div class="code-block">
-          <code data-fcp-installer-cmd>$f="$env:TEMP\fcp.exe"; Invoke-WebRequest "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe" -OutFile $f; Start-Process $f "/SILENT" -Wait; Remove-Item $f</code>
+          <code>winget install --id Hyacinthe-primus.FileConverterPro</code>
           <button class="copy-btn">Copy</button>
         </div>
 
-        <p style="margin-bottom:.75rem;font-size:.9rem;"><strong style="color:var(--ink)">Portable (extracts to Downloads):</strong></p>
+        <p style="margin-bottom:.75rem;font-size:.9rem;"><strong style="color:var(--ink)">Portable (PowerShell, extracts to Downloads):</strong></p>
         <div class="code-block">
           <code data-fcp-portable-cmd>$z="$env:TEMP\fcp.zip"; $d="$env:USERPROFILE\Downloads\FileConverterPro"; Invoke-WebRequest "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/File_Converter_Pro_v1.0.8.zip" -OutFile $z; Expand-Archive $z -DestinationPath $d -Force; Remove-Item $z; Start-Process explorer.exe $d</code>
           <button class="copy-btn">Copy</button>

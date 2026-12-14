@@ -25,9 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (FCP[key] !== undefined) el.href = FCP[key];
   });
 
-  document.querySelectorAll("[data-fcp-installer-cmd]").forEach((el) => {
-    el.textContent = `$f="$env:TEMP\\fcp.exe"; Invoke-WebRequest "${FCP.installerUrl}" -OutFile $f; Start-Process $f "/SILENT" -Wait; Remove-Item $f`;
-  });
   document.querySelectorAll("[data-fcp-portable-cmd]").forEach((el) => {
     el.textContent = `$z="$env:TEMP\\fcp.zip"; $d="$env:USERPROFILE\\Downloads\\FileConverterPro"; Invoke-WebRequest "${FCP.portableUrl}" -OutFile $z; Expand-Archive $z -DestinationPath $d -Force; Remove-Item $z; Start-Process explorer.exe $d`;
   });

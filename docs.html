@@ -120,11 +120,13 @@
               <li>Offers to add a Windows Defender exclusion for the install folder</li>
             </ul>
 
-            <h3>PowerShell one-liner (silent install)</h3>
+            <h3>Install with winget</h3>
+            <p>winget is the Windows Package Manager, available through <strong>App Installer</strong>. Install the desktop build without downloading anything manually:</p>
             <div class="code-block">
-              <code data-fcp-installer-cmd>$f="$env:TEMP\fcp.exe"; Invoke-WebRequest "https://github.com/Hyacinthe-primus/File-Converter-Pro/releases/latest/download/FileConverterPro_Setup_v1.0.8.exe" -OutFile $f; Start-Process $f "/SILENT" -Wait; Remove-Item $f</code>
+              <code>winget install --id Hyacinthe-primus.FileConverterPro</code>
               <button class="copy-btn">Copy</button>
             </div>
+            <p>Update it later with <code>winget upgrade --id Hyacinthe-primus.FileConverterPro</code>.</p>
 
             <h2 id="portable">Portable version</h2>
             <p>Download the <code>.zip</code> from the <a href="https://github.com/Hyacinthe-primus/File-Converter-Pro/releases" target="_blank" rel="noopener">Releases page</a>, extract anywhere, and run <code>FCP.exe</code>. Settings, history and achievements are stored in <code>%LOCALAPPDATA%\FileConverterPro</code>, so you can move the app folder without losing them. Set <code>FCP_DATA_DIR</code> to an absolute folder to keep the data beside the app instead.</p>
